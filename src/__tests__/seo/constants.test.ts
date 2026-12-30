@@ -67,8 +67,9 @@ describe("SEO constants", () => {
     expect(SERVICE_SLUGS).toContain("poop-scooping");
   });
 
-  it("LOCATION_SLUGS includes the five published regions", () => {
-    expect(LOCATION_SLUGS).toHaveLength(5);
+  it("LOCATION_SLUGS includes the six published regions", () => {
+    expect(LOCATION_SLUGS).toHaveLength(6);
+    expect(LOCATION_SLUGS).toContain("redondo-beach");
     expect(LOCATION_SLUGS).toContain("huntington-beach");
     expect(LOCATION_SLUGS).toContain("murrieta");
     expect(LOCATION_SLUGS).toContain("martinez");

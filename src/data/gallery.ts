@@ -54,6 +54,7 @@ export function locationGalleryPhotos(slug: string) {
     return [...palmDesertPhotos, ...turfGalleryPhotos];
   }
   if (slug === 'huntington-beach') return [...recentResidentialPhotos, ...orangeCountyPhotos, ...turfGalleryPhotos];
+  if (slug === 'redondo-beach') return [...orangeCountyPhotos, ...turfGalleryPhotos];
   if (slug === 'murrieta') return [...recentResidentialPhotos, ...turfGalleryPhotos];
   if (slug === 'martinez') return [...bayAreaPhotos, ...turfGalleryPhotos];
   if (slug === 'sacramento') return [...sacramentoPhotos, ...turfGalleryPhotos];

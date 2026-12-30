@@ -7,7 +7,7 @@ import { AnimateOnScroll, StaggerContainer, StaggerItem } from '@/components/ui/
 export const metadata: Metadata = {
   title: 'Service Locations | Artificial Turf Cleaning Across California',
   description:
-    "Murphy's Turf provides professional artificial turf cleaning and disinfecting services across California. Serving Huntington Beach, Murrieta, Martinez, Sacramento, and Palm Desert.",
+    "Murphy's Turf provides professional artificial turf cleaning and disinfecting services across California. Serving Huntington Beach, Redondo Beach, Murrieta, Martinez, Sacramento, and Palm Desert.",
   alternates: {
     canonical: '/locations',
   },
@@ -15,6 +15,7 @@ export const metadata: Metadata = {
 
 const regionHighlights: Record<string, string> = {
   'huntington-beach': 'LA Coast',
+  'redondo-beach': 'South Bay',
   murrieta: 'Inland Empire',
   martinez: 'East Bay',
   sacramento: 'Central Valley',

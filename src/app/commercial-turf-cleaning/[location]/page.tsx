@@ -171,6 +171,7 @@ export default async function CommercialRegionPage({
       </section>
 
       {/* CITY LINKS */}
+      {region.subLocations.length > 0 && (
       <section className="py-14 sm:py-20 bg-cream">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl sm:text-3xl font-bold text-charcoal font-heading mb-6 text-center">
@@ -193,6 +194,7 @@ export default async function CommercialRegionPage({
           </div>
         </div>
       </section>
+      )}
 
       <FAQ items={commercialOverview.faqs} />
 

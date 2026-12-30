@@ -16,6 +16,7 @@ const REQUIRED_FIELDS = [
 
 const EXPECTED_PHONES: Record<string, string> = {
   'huntington-beach': '951-331-3300',
+  'redondo-beach': '951-331-3300',
   murrieta: '951-331-3300',
   martinez: '925-338-0048',
   sacramento: '916-432-5033',
@@ -23,8 +24,8 @@ const EXPECTED_PHONES: Record<string, string> = {
 };
 
 describe('locations data', () => {
-  it('contains five core service areas', () => {
-    expect(locations).toHaveLength(5);
+  it('contains six core service areas', () => {
+    expect(locations).toHaveLength(6);
   });
 
   describe('slug integrity', () => {
