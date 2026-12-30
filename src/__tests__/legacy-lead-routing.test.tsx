@@ -34,7 +34,8 @@ it.each(['residential', 'commercial'] as const)('accepts actual LeadForm routing
     }));
     expect(response.status, `${kind} form for ${routing.locationCity} must be accepted`).toBe(200);
     const payload = JSON.parse(String(vi.mocked(fetch).mock.lastCall?.[1]?.body));
-    expect(payload.tags).toEqual(['website-lead', `location-${page.region}`]);
+    // Redondo Beach shares Huntington Beach routing until it has its own.
+    expect(payload.tags).toEqual(['website-lead', `location-${page.region}`, ...(page.region === 'redondo-beach' ? ['location-huntington-beach'] : [])]);
     expect(payload.customFields).toContainEqual({ id: 'zXPUvnAUEX1nFUT0kRKM', field_value: `Website - ${routing.locationCity}` });
   }
   expect(fetch).toHaveBeenCalledTimes(pages.length);

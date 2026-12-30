@@ -70,6 +70,6 @@ it.each(locations.filter((location) => location.slug !== 'palm-desert'))('preser
   }));
   expect(response.status).toBe(200);
   const payload = JSON.parse(String(vi.mocked(fetch).mock.calls[0][1]?.body));
-  expect(payload.tags).toEqual(['website-lead', `location-${location.slug}`]);
+  expect(payload.tags).toEqual(['website-lead', `location-${location.slug}`, ...(location.slug === 'redondo-beach' ? ['location-huntington-beach'] : [])]);
   expect(payload.customFields).toContainEqual({ id: 'zXPUvnAUEX1nFUT0kRKM', field_value: `Website - ${location.neighborhoods[0]}` });
 });

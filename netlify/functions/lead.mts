@@ -17,6 +17,13 @@ const FIELD_TIMELINE = "ImZSphv7MkTINVPnx5cc";
 const FIELD_CONSENT = "EkqebbONQPtvVGj4lauv";
 const FIELD_CONTACT_SOURCE = "zXPUvnAUEX1nFUT0kRKM";
 
+// Redondo Beach / South Bay has no HighLevel routing of its own yet, so its
+// leads also carry the Huntington Beach tag. Remove this entry once
+// location-redondo-beach has its own workflow and pipeline.
+const SHARED_ROUTING_TAGS: Record<string, string[]> = {
+  'redondo-beach': ['location-huntington-beach'],
+};
+
 // ---------------------------------------------------------------------------
 // Helpers
 // ---------------------------------------------------------------------------
@@ -111,7 +118,7 @@ export default async function handler(req: Request) {
     email,
     city,
     source: "Website",
-    tags: ["website-lead", `location-${location.slug}`],
+    tags: ["website-lead", `location-${location.slug}`, ...(SHARED_ROUTING_TAGS[location.slug] ?? [])],
     customFields: [
       { id: FIELD_TURF_ISSUES, field_value: turfIssues },
       { id: FIELD_TIMELINE, field_value: timeline },
