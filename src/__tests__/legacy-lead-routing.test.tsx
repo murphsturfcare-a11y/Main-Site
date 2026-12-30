@@ -20,7 +20,7 @@ it.each(['residential', 'commercial'] as const)('accepts actual LeadForm routing
   const pages = kind === 'residential'
     ? residentialLocationParams().map((params) => ({ region: params.slug, render: () => ResidentialCity({ params: Promise.resolve(params) }) }))
     : commercialSubLocationParams().map((params) => ({ region: params.location, render: () => CommercialCity({ params: Promise.resolve(params) }) }));
-  expect(pages).toHaveLength(61);
+  expect(pages).toHaveLength(74);
   for (const page of pages) {
     observed.length = 0;
     renderToStaticMarkup(await page.render());
