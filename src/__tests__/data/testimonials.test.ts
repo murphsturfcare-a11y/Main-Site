@@ -10,8 +10,11 @@ const REQUIRED_STRING_FIELDS = [
 ] as const;
 
 describe('testimonials data', () => {
-  it('has no published reviews without source provenance', () => {
-    expect(testimonials).toEqual([]);
+  it('links every published review to its public Google source', () => {
+    expect(testimonials.length).toBeGreaterThan(0);
+    for (const testimonial of testimonials) {
+      expect(testimonial.sourceUrl).toMatch(/^https:\/\/search\.google\.com\/local\/reviews\?placeid=/);
+    }
   });
 
   it('each testimonial has all required fields with non-empty string values', () => {

@@ -3,8 +3,19 @@
 import { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { Menu, X } from 'lucide-react';
+import { usePathname } from 'next/navigation';
+import { Menu, Phone, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { locations } from '@/data/locations';
+
+// Area pages show that area's own number; every other page shows the main line.
+const MAIN_PHONE = '951-331-3300';
+
+function phoneForPath(pathname: string | null): string {
+  const [section, slug] = (pathname ?? '').split('/').filter(Boolean);
+  if (section !== 'locations' && section !== 'commercial-turf-cleaning') return MAIN_PHONE;
+  return locations.find((location) => location.slug === slug)?.phone ?? MAIN_PHONE;
+}
 
 /* ------------------------------------------------------------------ */
 /*  Header                                                             */
@@ -12,6 +23,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 export default function Header() {
   const [drawerOpen, setDrawerOpen] = useState(false);
+  const phone = phoneForPath(usePathname());
 
   /* Lock body scroll when drawer is open */
   useEffect(() => {
@@ -82,12 +94,22 @@ export default function Header() {
         </div>
 
         {/* ---- Desktop CTA ---- */}
-        <Link
-          href="/locations"
-          className="hidden lg:inline-flex bg-sage text-forest-dark px-5 py-2.5 rounded-lg font-semibold hover:bg-sage-light transition-colors duration-200"
-        >
-          Get Free Quote
-        </Link>
+        <div className="hidden lg:flex lg:items-center lg:gap-5">
+          <a
+            href={`tel:${phone.replace(/\D/g, '')}`}
+            className="inline-flex items-center gap-2 whitespace-nowrap font-body text-lg font-bold text-forest hover:text-forest-dark transition-colors duration-200"
+            aria-label={`Call ${phone}`}
+          >
+            <Phone className="h-5 w-5" aria-hidden="true" />
+            {phone}
+          </a>
+          <Link
+            href="/locations"
+            className="inline-flex whitespace-nowrap bg-sage text-forest-dark px-5 py-2.5 rounded-lg font-semibold hover:bg-sage-light transition-colors duration-200"
+          >
+            Get Free Quote
+          </Link>
+        </div>
 
         {/* ---- Mobile hamburger ---- */}
         <button

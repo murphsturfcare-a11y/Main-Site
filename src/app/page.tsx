@@ -4,6 +4,7 @@ import { homepageGalleryPhotos } from '@/data/gallery';
 import HeroMedia from '@/components/sections/HeroMedia';
 import { locations } from '@/data/locations';
 import { homeFaqs as faqs } from '@/data/home-faqs';
+import TestimonialSection from '@/components/sections/TestimonialSection';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { generateWebsiteSchema } from '@/lib/seo/schema';
 import {
@@ -22,28 +23,28 @@ const services = [
     name: 'Pet Hair & Debris Removal',
     slug: 'pet-hair-debris',
     description:
-      'We remove pet hair, waste, leaves, branches, and run a magnet for metal objects while de-weeding edges and seams as part of the agreed cleaning scope.',
+      'We clear out pet hair, waste, leaves, and branches, pull weeds along the edges, and run a magnet to pick up bits of metal.',
     image: '/images/gallery/service-pet-hair-debris.jpeg',
   },
   {
     name: 'Blooming & De-Compacting',
     slug: 'blooming-decompacting',
     description:
-      'We assess flattened fibers and compacted areas for suitable grooming. Results depend on the condition of the installed turf.',
+      'We brush flat, matted turf to help it stand back up. Results depend on the age and condition of your turf.',
     image: '/images/gallery/service-turf-blooming-v2.png',
   },
   {
     name: 'Disinfect & Deodorize',
     slug: 'disinfect-deodorize',
     description:
-      'We treat odor-prone turf and explain the product-specific precautions, drying time, and next steps before your family returns to the yard.',
+      'We treat smelly turf, then tell you how long it needs to dry and when kids and pets can go back out.',
     image: '/images/gallery/service-turf-disinfecting-v2.jpeg',
   },
   {
     name: 'Poop Scooping & Removal',
     slug: 'poop-scooping',
     description:
-      'Convenient pet waste removal plans designed to keep your yard fresh, clean, and ready for your family to enjoy every day.',
+      "We pick up after your pets on a regular schedule, so your yard stays clean and you don't have to do it.",
     image: '/images/gallery/service-turf-deodorizing.png',
   },
 ];
@@ -61,7 +62,7 @@ const processSteps = [
   {
     image: '/images/gallery/process-schedule-estimate.png',
     title: 'Get Your Fast Online Quote',
-    description: 'Share measurements and photos so we can review the scope and advise whether a visit is needed',
+    description: "Send us your turf size and a few photos. We'll let you know if we need to stop by first",
   },
   {
     image: '/images/gallery/process-get-job-done.png',
@@ -135,7 +136,7 @@ export default function Home() {
                 <span className="text-sage-light">Less Upkeep.</span>
               </h1>
               <p className="mt-5 text-lg sm:text-xl text-gray-200 font-body leading-relaxed max-w-xl">
-                Artificial turf cleaning, pet odor treatment, and maintenance for California homes and businesses.
+                We clean artificial turf, treat pet smells, and keep yards looking good for homes and businesses across California.
               </p>
             </div>
 
@@ -220,13 +221,13 @@ export default function Home() {
                 Reliable Turf Cleaning &amp; Maintenance
               </h2>
               <p className="mt-5 font-body text-charcoal-light text-lg leading-relaxed">
-                We help homeowners and property managers address debris, pet odor, and matted turf. Your quote confirms the areas and services included, with care instructions suited to your installation.
+                Dirt, pet smells, and flat turf are what we take care of, at homes and businesses. Your quote spells out what we&apos;ll clean and what&apos;s included before we start.
               </p>
               <ul className="mt-6 space-y-3">
                 {[
-                  { icon: PawPrint, label: 'Care for Pet Yards' },
-                  { icon: Leaf, label: 'Surface-Specific Care' },
-                  { icon: ThumbsUp, label: 'Clear Service Scope' },
+                  { icon: PawPrint, label: 'We Tackle Pet Smells' },
+                  { icon: Leaf, label: 'Care That Fits Your Turf' },
+                  { icon: ThumbsUp, label: "Know What You're Paying For" },
                 ].map((item) => {
                   const Icon = item.icon;
                   return (
@@ -347,6 +348,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* ────────────────── 6. CUSTOMER REVIEWS ────────────────── */}
+      <TestimonialSection />
 
       {/* ────────────────── 7. FAQ ACCORDION ────────────────── */}
       <section className="bg-cream py-14 sm:py-20">

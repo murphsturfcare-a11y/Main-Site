@@ -1,5 +1,8 @@
 import { render, screen, fireEvent } from '@testing-library/react';
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
+
+const navigation = vi.hoisted(() => ({ pathname: '/' }));
+vi.mock('next/navigation', () => ({ usePathname: () => navigation.pathname }));
 
 
 import Header from '@/components/layout/Header';
@@ -56,5 +59,19 @@ describe('Header', () => {
     render(<Header />);
     const nav = screen.getByRole('navigation', { name: 'Main navigation' });
     expect(nav).toBeInTheDocument();
+  });
+
+  it.each([
+    ['/', '951-331-3300'],
+    ['/blog', '951-331-3300'],
+    ['/locations/redondo-beach', '951-331-3300'],
+    ['/locations/palm-desert/turf-cleaning-in-indio', '760-330-2256'],
+    ['/commercial-turf-cleaning/sacramento', '916-432-5033'],
+    ['/locations/martinez', '925-338-0048'],
+  ])('shows the right number on %s', (pathname, phone) => {
+    navigation.pathname = pathname;
+    render(<Header />);
+    expect(screen.getByRole('link', { name: `Call ${phone}` })).toHaveAttribute('href', `tel:${phone.replace(/\D/g, '')}`);
+    navigation.pathname = '/';
   });
 });

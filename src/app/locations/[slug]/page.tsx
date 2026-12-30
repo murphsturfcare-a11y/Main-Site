@@ -70,7 +70,7 @@ const processSteps = [
   {
     image: '/images/gallery/process-schedule-estimate.png',
     title: 'Get Your Fast Online Quote',
-    description: 'Send measurements and photos so we can review the service scope',
+    description: 'Send us your turf size and a few photos',
   },
   {
     image: '/images/gallery/process-get-job-done.png',
@@ -277,7 +277,7 @@ export default async function LocationPage({
               Our Services in {location.city}
             </h2>
             <p className="text-lg text-charcoal-light font-body max-w-2xl mx-auto">
-              Choose services for the condition and use of your property.
+              Pick what your turf needs, or ask us and we&apos;ll help you choose.
             </p>
           </AnimateOnScroll>
 
@@ -336,13 +336,13 @@ export default async function LocationPage({
                 Reliable Turf Cleaning &amp; Maintenance
               </h2>
               <p className="text-charcoal-light font-body leading-relaxed text-base mb-8">
-                We review your turf condition, pet use, and access needs to plan a clear service scope for {location.city} and surrounding communities.
+                {`We clean turf in ${location.city} and nearby communities. Tell us about your yard and your pets, and your quote will spell out what's included before we start.`}
               </p>
               <div className="flex flex-wrap gap-4">
                 {[
-                  { icon: PawPrint, label: 'Care for Pet Yards' },
-                  { icon: Leaf, label: 'Surface-Specific Care' },
-                  { icon: ThumbsUp, label: 'Clear Service Scope' },
+                  { icon: PawPrint, label: 'We Tackle Pet Smells' },
+                  { icon: Leaf, label: 'Care That Fits Your Turf' },
+                  { icon: ThumbsUp, label: "Know What You're Paying For" },
                 ].map((badge) => (
                   <div
                     key={badge.label}
