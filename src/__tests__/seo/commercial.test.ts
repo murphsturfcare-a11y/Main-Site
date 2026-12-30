@@ -21,8 +21,7 @@ describe("commercial data layer", () => {
     for (const region of commercialRegions) {
       expect(region.slug).toBeTruthy();
       expect(region.region).toBeTruthy();
-      // Redondo Beach is a single-city region until nearby cities are confirmed.
-      if (region.slug !== 'redondo-beach') expect(region.subLocations.length).toBeGreaterThan(0);
+      expect(region.subLocations.length).toBeGreaterThan(0);
     }
   });
 

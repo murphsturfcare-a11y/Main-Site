@@ -29,17 +29,30 @@ export const locations: Location[] = [
   },
   {
     "slug": "redondo-beach",
-    "name": "Redondo Beach",
+    "name": "Redondo Beach / South Bay",
     "state": "CA",
-    "description": "Artificial turf cleaning in Redondo Beach. Request debris removal, grooming, pet odor treatment, or waste pickup based on your property's condition and use. Share the address, approximate turf size, and access details for a quote.",
-    "serviceAreaDescription": "Murphy's Turf provides professional artificial turf cleaning in Redondo Beach for homes, shared courtyards, and commercial properties. Share your street address to confirm service at your property.",
+    "description": "Artificial turf cleaning in Redondo Beach and the South Bay. Request debris removal, grooming, pet odor treatment, or waste pickup based on your property's condition and use. Share the address, approximate turf size, and access details for a quote.",
+    "serviceAreaDescription": "Murphy's Turf provides professional artificial turf cleaning in Redondo Beach and across the South Bay, including Hermosa Beach, Manhattan Beach, Torrance, El Segundo, Hawthorne, Lawndale, Gardena, Carson, Lomita, and the Palos Verdes Peninsula.",
     "neighborhoods": [
-      "Redondo Beach"
+      "Redondo Beach",
+      "Hermosa Beach",
+      "Manhattan Beach",
+      "Torrance",
+      "El Segundo",
+      "Hawthorne",
+      "Lawndale",
+      "Gardena",
+      "Carson",
+      "Lomita",
+      "Palos Verdes Estates",
+      "Rancho Palos Verdes",
+      "Rolling Hills",
+      "Rolling Hills Estates"
     ],
     "phone": "951-331-3300",
     "address": "Redondo Beach, CA service area",
-    "metaTitle": "Artificial Turf Cleaning in Redondo Beach, CA | Murphy's Turf",
-    "metaDescription": "Turf cleaning in Redondo Beach, CA: debris removal, grooming, odor treatment and pet waste pickup. Call 951-331-3300 for a free quote."
+    "metaTitle": "Artificial Turf Cleaning in Redondo Beach & South Bay | Murphy's Turf",
+    "metaDescription": "Turf cleaning in Redondo Beach & the South Bay: debris removal, grooming, odor treatment and pet waste pickup. Call 951-331-3300 for a free quote."
   },
   {
     "slug": "murrieta",

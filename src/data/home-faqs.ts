@@ -25,7 +25,7 @@ export const homeFaqs = [
   },
   {
     "question": "What areas do you serve?",
-    "answer": "We serve the Orange County and LA coastal area, Redondo Beach, Murrieta and the Inland Empire, Martinez and the East Bay, Greater Sacramento, and Palm Desert with nearby desert cities. Share your address to confirm coverage."
+    "answer": "We serve the Orange County and LA coastal area, Redondo Beach and the South Bay, Murrieta and the Inland Empire, Martinez and the East Bay, Greater Sacramento, and Palm Desert with nearby desert cities. Share your address to confirm coverage."
   },
   {
     "question": "Can you fix matted or flattened turf?",

@@ -205,9 +205,7 @@ export default function CommercialHubPage() {
                 <MapPin className="w-6 h-6 text-sage mb-3" />
                 <h3 className="font-heading font-bold text-charcoal text-lg mb-2">{region.region}</h3>
                 <p className="text-charcoal-light font-body text-sm mb-3 flex-1">
-                  {region.subLocations.length > 0
-                    ? `Serving ${region.subLocations.length}+ cities including ${region.subLocations.slice(0, 3).map((s) => s.name).join(', ')}.`
-                    : `Serving commercial properties in ${region.city}.`}
+                  Serving {region.subLocations.length}+ cities including {region.subLocations.slice(0, 3).map((s) => s.name).join(', ')}.
                 </p>
                 <span className="text-forest font-semibold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
                   View Area <ArrowRight className="w-4 h-4" />

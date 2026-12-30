@@ -3,7 +3,7 @@ import type { FAQItem } from '../types';
 export const faqs: FAQItem[] = [
   {
     "question": "What areas does Murphy's Turf serve?",
-    "answer": "Murphy's Turf serves communities across California including Huntington Beach and the greater LA coastal area, Redondo Beach, Murrieta and the Inland Empire, Martinez and the East Bay/Contra Costa County, Greater Sacramento, and Palm Desert with Indian Wells, Bermuda Dunes, La Quinta, Indio, and Coachella. Share your address to confirm service along the desert boundary.",
+    "answer": "Murphy's Turf serves communities across California including Huntington Beach and the greater LA coastal area, Redondo Beach and the South Bay, Murrieta and the Inland Empire, Martinez and the East Bay/Contra Costa County, Greater Sacramento, and Palm Desert with Indian Wells, Bermuda Dunes, La Quinta, Indio, and Coachella. Share your address to confirm service along the desert boundary.",
     "category": "general"
   },
   {
